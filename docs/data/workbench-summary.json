@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28 15:55:09",
+    "generatedAt": "2026-12-28 17:13:54",
     "moduleCount": 4,
     "updateTime": "14:00",
     "timezone": "Asia/Shanghai",
-    "latestDate": "2026-12-28",
+    "latestDate": "2026-12-29",
     "dateNote": "四个模块按各自 14:00 任务独立更新，数据日期以各卡片标注为准",
     "dataMode": "真实行情 / 官方信息离线快照",
     "sources": [
@@ -51,7 +51,7 @@
       "tone": "up",
       "score": 6.0,
       "action": "中短债可分批配置，定投照常；别因为一天上涨就加大金额。",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "alert": {
       "triggered": 0,
@@ -208,8 +208,8 @@
       "sub": "排名 · 自选 · 晴雨表 · 弹窗提醒",
       "icon": "shield",
       "accent": "#0e9aa7",
-      "date": "2026-12-28",
-      "weekday": "周一",
+      "date": "2026-12-29",
+      "weekday": "周二",
       "navDate": "2026-12-28",
       "badge": "晴雨「多云转晴」6.0/10",
       "headline": "榜首近三年 +42.49% · 最大回撤 1.76%",
