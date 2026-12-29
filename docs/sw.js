@@ -4,7 +4,7 @@
  * 四个模块页面已内联进 index.html，不再预缓存 pages/ 子页面。
  * 缓存版本由 scripts/build_workbench.py 按数据日期自动刷新。
  */
-const CACHE = 'fwb-987cc1c4e5';
+const CACHE = 'fwb-deb769ab18';
 
 const ASSETS = [
   './',
