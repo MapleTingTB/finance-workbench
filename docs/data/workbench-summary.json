@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31 13:31:10",
+    "generatedAt": "2026-12-31 14:09:06",
     "moduleCount": 4,
     "updateTime": "14:00",
     "timezone": "Asia/Shanghai",
@@ -213,7 +213,7 @@
       "navDate": "2026-12-31",
       "badge": "晴雨「阴」4.0/10",
       "headline": "榜首近三年 +42.6% · 最大回撤 1.76%",
-      "desc": "005909 相对上次买入 +1.03%；跌幅提醒未触发",
+      "desc": "005909 相对上次买入 +0.93%；跌幅提醒未触发",
       "stats": [
         {
           "k": "榜首近3年",
@@ -233,7 +233,7 @@
         "threshold": 0.7,
         "status": "skipped_no_trigger",
         "detail": "本次无基金跌幅超过 0.7%，按规则不弹窗（未触发）",
-        "sinceBuy": "相对上次买入 +1.03% · 未触发"
+        "sinceBuy": "相对上次买入 +0.93% · 未触发"
       },
       "tone": "down"
     }
